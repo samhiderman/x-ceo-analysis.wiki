@@ -7,7 +7,7 @@ VIDEO SCREEN RECORDINGS AND ANALYTICS DATA TRANSCRIBED
 
 | MONTH | TOTAL TWEETS | YEAR | RESOURCE LINK | LIKES | REPOSTS | TOTAL REACH (PEOPLE) | INCLUDES IMAGE (Y/N) | 
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| SEPTEMBER | x | 2023 | [x](https://github.com/samhiderman/x-ceo-analysis/wiki/September-2023) | x | x | x | x |
+| SEPTEMBER | x | 2023 | [SOURCE](https://github.com/samhiderman/x-ceo-analysis/wiki/September-2023) | x | x | x | x |
 | AUGUST | x | 2023 | x | x | x | x | x |
 | JULY| x | 2023 | x | x | x | x | x |
 | JUNE | x | 2023 | x | x | x | x | x |
